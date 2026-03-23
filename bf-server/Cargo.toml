@@ -1,0 +1,8 @@
+[package]
+name = "bf-server"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+bf-core = { path = "../bf-core" }
+bf-protocol = { path = "../bf-protocol" }

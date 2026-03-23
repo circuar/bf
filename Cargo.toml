@@ -1,0 +1,8 @@
+[workspace]
+members = [
+    "bf-core",
+    "bf-protocol",
+    "bf-server",
+    "bf-cli",
+]
+resolver = "2"
